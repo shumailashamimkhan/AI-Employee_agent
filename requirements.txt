@@ -1,0 +1,2 @@
+# Dependencies for AI Employee Agent
+watchdog>=6.0.0
